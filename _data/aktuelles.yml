@@ -1,15 +1,28 @@
 # Einträge der Seite "Aktuelles".
-# Neuer Eintrag: Block kopieren und anpassen. Datum als "JJJJ-MM-TT".
-# Die Reihenfolge ist egal, der neueste Eintrag steht automatisch oben.
+# Neuer Eintrag: Block kopieren und anpassen. Vergangene Einträge einfach löschen.
+#   datum:    Beginn als "JJJJ-MM-TT", danach wird sortiert (der nächste Termin steht oben)
+#   zeitraum: so wird das Datum auf der Seite angezeigt
+#   text:     Kurztext, kann auch weggelassen werden
 
-- datum: "2026-12-20"
-  titel: "Beispiel-Eintrag 1 (Platzhalter)"
-  text: "Hier steht ein kurzer Text von zwei bis drei Sätzen. Zum Beispiel: worum es geht, wann und wo es stattfindet und wie man sich anmeldet."
+- datum: "2027-02-05"
+  zeitraum: "5.–14. Februar 2027"
+  titel: "Holzwoche aufm Karla*hof"
 
-- datum: "2026-11-15"
-  titel: "Beispiel-Eintrag 2 (Platzhalter)"
-  text: "Hier steht ein kurzer Text von zwei bis drei Sätzen. Zum Beispiel: ein Rückblick auf eine Mitmach-Aktion."
+- datum: "2027-02-19"
+  zeitraum: "19.–21. Februar 2027"
+  titel: "Feldrain-Heckenpflege"
+  text: "Außerdem evtl. Entfernung mancher Gatter und Feldsollhang freischneiden."
 
-- datum: "2026-10-01"
-  titel: "Beispiel-Eintrag 3 (Platzhalter)"
-  text: "Hier steht ein kurzer Text von zwei bis drei Sätzen. Zum Beispiel: Neuigkeiten aus dem Verein."
+- datum: "2027-03-18"
+  zeitraum: "18.–21. März 2027"
+  titel: "Steine sammeln und Feldsollhang freischneiden"
+
+- datum: "2027-06-01"
+  zeitraum: "1.–13. Juni 2027"
+  titel: "Mahd"
+  text: "Falls das Wetter dann nicht passt, die ersten beiden Augustwochen (1.–15. August)."
+
+- datum: "2027-07-14"
+  zeitraum: "14.–18. Juli 2027"
+  titel: "Jakobs-Kreuzkraut und Neophyten entfernen"
+  text: "FLINTA* only."
