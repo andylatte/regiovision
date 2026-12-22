@@ -1,0 +1,39 @@
+---
+layout: compress
+---
+<!DOCTYPE html>
+<html lang="de">
+
+{% include head_noindex.html %}
+
+<body class="site">
+
+<link rel="stylesheet" href="{{ '/assets/v3/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+
+{% include v3_header.html %}
+
+<div class="hero lazyload hero__home hero--logo" data-bg="{{ '/assets/v2/hintergrund.jpg' | relative_url }}">
+  <div class="hero__wrap">
+    <img class="hero__logo" src="{{ '/assets/v3/logo.png' | relative_url }}" width="480" height="651" alt="">
+    <h1 class="hero__title">{{ site.title | escape }}</h1>
+    <p class="hero__meta"><strong>Landwirtschaftlicher Betrieb<br>&amp; gemeinnütziger Verein</strong></p>
+    <p class="hero__meta">für agrarökologische Bildung,<br>Landschaftspflege und Naturschutz</p>
+  </div>
+</div>
+
+  <main class="site__content">
+
+    <div class="container">
+      <div class="page-content page-content--spalten">
+
+        {{ content }}
+
+      </div>
+    </div>
+
+  </main>
+
+  {% include footer.html %}
+</body>
+
+</html>

@@ -1,7 +1,7 @@
 <header class="kopf">
   <nav aria-label="Hauptnavigation">
-    {% for item in site.data.v2.navigation %}
-      {% assign url = site.data.v2.base | append: item.link %}
+    {% for item in site.data.navigation %}
+      {% assign url = page.base | append: item.link %}
       {% unless forloop.first %}<span aria-hidden="true">&raquo;</span>{% endunless %}
       <a href="{{ url | relative_url }}"{% if page.url == url %} aria-current="page"{% endif %}>{{ item.name }}</a>
     {% endfor %}

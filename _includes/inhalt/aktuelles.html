@@ -1,0 +1,8 @@
+{% assign eintraege = site.data.aktuelles | sort: "datum" %}
+{% for eintrag in eintraege %}
+<article class="eintrag">
+  <time datetime="{{ eintrag.datum }}">{{ eintrag.zeitraum }}</time>
+  <h2>{{ eintrag.titel | escape }}</h2>
+  {% if eintrag.text %}<p>{{ eintrag.text }}</p>{% endif %}
+</article>
+{% endfor %}

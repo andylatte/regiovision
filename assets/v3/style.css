@@ -1,0 +1,75 @@
+/* Ergänzungen zum bestehenden Theme (assets/css/main.css), nur für /v3/ */
+
+.hero--logo {
+  min-height: 31rem;
+}
+
+.hero--logo .hero__wrap {
+  color: #fff;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, .7);
+}
+
+.hero--logo .hero__title {
+  padding: 1rem 0 .5rem;
+}
+
+.hero--logo .hero__meta {
+  margin-bottom: .75rem;
+}
+
+.hero--logo .hero__logo {
+  display: block;
+  width: auto;
+  height: 12.5rem;
+  margin: 0 auto;
+}
+
+.hero__wrap--logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero__wrap--logo .hero__logo {
+  width: auto;
+  height: 5.5rem;
+  margin-right: 1.5rem;
+}
+
+.hero__wrap--logo .hero__title {
+  margin: 0;
+}
+
+@media (min-width: 48em) {
+  .page-content--spalten {
+    columns: 2;
+    column-gap: 3rem;
+  }
+}
+
+@media (min-width: 62em) {
+  /* Die Navigation liegt hier über dem Foto */
+  .hero--logo .hero__wrap {
+    top: calc(50% + 1.875rem);
+  }
+}
+
+/* Aktuelles */
+
+.eintrag {
+  margin-bottom: 1.75rem;
+  padding-bottom: 1.75rem;
+  border-bottom: 1px solid #ededed;
+}
+
+.eintrag:last-child {
+  border-bottom: 0;
+}
+
+.eintrag h2 {
+  margin: 0;
+}
+
+.eintrag p {
+  margin: .5rem 0 0;
+}
