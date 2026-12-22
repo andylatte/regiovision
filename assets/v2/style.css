@@ -76,6 +76,7 @@ p {
   height: 98.6%;
   margin: 0;
   text-align: center;
+  pointer-events: none; /* sonst liegt das Logo klickbar über der Navigation */
 }
 
 .titelbild img {
