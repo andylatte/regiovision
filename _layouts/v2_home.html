@@ -1,0 +1,17 @@
+---
+layout: compress
+---
+<!DOCTYPE html>
+<html lang="de">
+{% include v2_head.html %}
+<body>
+  {% include v2_header.html %}
+  <div class="titelbild">
+    <h1><img src="{{ '/assets/v2/logo.png' | relative_url }}" width="800" height="1469" alt="RegioVision e.V. – Landwirtschaftlicher Betrieb &amp; gemeinnütziger Verein für agrarökologische Bildung, Landschaftspflege und Naturschutz"></h1>
+  </div>
+  <main class="spalten">
+    {{ content }}
+  </main>
+  {% include v2_footer.html %}
+</body>
+</html>

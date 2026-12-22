@@ -1,0 +1,15 @@
+---
+layout: v2_page
+title: Aktuelles
+permalink: /v2/aktuelles/
+lang: de
+sitemap: false
+---
+{% assign eintraege = site.data.aktuelles | sort: "datum" | reverse %}
+{% for eintrag in eintraege %}
+<article class="eintrag">
+  <time datetime="{{ eintrag.datum }}">{{ eintrag.datum | date: "%d.%m.%Y" }}</time>
+  <h2>{{ eintrag.titel | escape }}</h2>
+  <p>{{ eintrag.text }}</p>
+</article>
+{% endfor %}

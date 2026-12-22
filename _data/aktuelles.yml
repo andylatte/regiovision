@@ -1,0 +1,15 @@
+# Einträge der Seite "Aktuelles".
+# Neuer Eintrag: Block kopieren und anpassen. Datum als "JJJJ-MM-TT".
+# Die Reihenfolge ist egal, der neueste Eintrag steht automatisch oben.
+
+- datum: "2026-12-20"
+  titel: "Beispiel-Eintrag 1 (Platzhalter)"
+  text: "Hier steht ein kurzer Text von zwei bis drei Sätzen. Zum Beispiel: worum es geht, wann und wo es stattfindet und wie man sich anmeldet."
+
+- datum: "2026-11-15"
+  titel: "Beispiel-Eintrag 2 (Platzhalter)"
+  text: "Hier steht ein kurzer Text von zwei bis drei Sätzen. Zum Beispiel: ein Rückblick auf eine Mitmach-Aktion."
+
+- datum: "2026-10-01"
+  titel: "Beispiel-Eintrag 3 (Platzhalter)"
+  text: "Hier steht ein kurzer Text von zwei bis drei Sätzen. Zum Beispiel: Neuigkeiten aus dem Verein."
