@@ -1,7 +1,7 @@
-# Navigation der neuen Versionen unter /v2/, /v3/ und /v4/.
-# Die Texte aller Versionen liegen gemeinsam in _includes/inhalt/.
+# Navigation der neuen Versionen unter /v2/ und /v4/.
+# Die Texte beider Versionen liegen gemeinsam in _includes/inhalt/.
 # Beim Umzug auf die Hauptadresse in den Dateien der gewählten Version
-# base auf "" setzen und "/v2", "/v3" bzw. "/v4" aus dem permalink entfernen.
+# base auf "" setzen und "/v2" bzw. "/v4" aus dem permalink entfernen.
 - {name: 'Home', link: '/'}
 - {name: 'Aktuelles', link: '/aktuelles/'}
 - {name: 'Impressum', link: '/impressum/'}

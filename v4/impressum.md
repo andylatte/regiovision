@@ -1,5 +1,5 @@
 ---
-layout: v3_page
+layout: v4_page
 title: Impressum
 permalink: /v4/impressum/
 lang: de

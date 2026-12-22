@@ -1,5 +1,5 @@
 ---
-layout: v3_page
+layout: v4_page
 title: Kontakt
 permalink: /v4/kontakt/
 lang: de

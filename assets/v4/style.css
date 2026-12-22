@@ -1,4 +1,4 @@
-/* Ergänzungen zum bestehenden Theme (assets/css/main.css), für /v3/ und /v4/ */
+/* Ergänzungen zum bestehenden Theme (assets/css/main.css), nur für /v4/ */
 
 .hero--logo {
   min-height: 31rem;
@@ -74,7 +74,7 @@
   margin: .5rem 0 0;
 }
 
-/* /v4/: Schriftzug im Titelbild in Garamond wie in der Logo-Datei */
+/* Schriftzug im Titelbild in Garamond wie in der Logo-Datei */
 
 @font-face {
   font-family: "EB Garamond";
