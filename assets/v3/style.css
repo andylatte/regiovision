@@ -1,4 +1,4 @@
-/* Ergänzungen zum bestehenden Theme (assets/css/main.css), nur für /v3/ */
+/* Ergänzungen zum bestehenden Theme (assets/css/main.css), für /v3/ und /v4/ */
 
 .hero--logo {
   min-height: 31rem;
@@ -72,4 +72,47 @@
 
 .eintrag p {
   margin: .5rem 0 0;
+}
+
+/* /v4/: Schriftzug im Titelbild in Garamond wie in der Logo-Datei */
+
+@font-face {
+  font-family: "EB Garamond";
+  src: url("../v2/fonts/eb-garamond-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "EB Garamond";
+  src: url("../v2/fonts/eb-garamond-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+.hero--garamond .hero__wrap {
+  font-family: "EB Garamond", Garamond, Georgia, serif;
+}
+
+.hero--garamond .hero__title {
+  padding: 1.25rem 0 0;
+  margin-bottom: .1rem;
+  font-size: 2.3rem;
+  line-height: 1.2;
+}
+
+.hero--garamond .hero__meta {
+  margin-bottom: 1rem;
+  font-size: 1.45rem;
+  line-height: 1.25;
+}
+
+@media (min-width: 48em) {
+  .hero--garamond .hero__title {
+    font-size: 2.625rem;
+  }
+
+  .hero--garamond .hero__meta {
+    font-size: 1.65rem;
+  }
 }

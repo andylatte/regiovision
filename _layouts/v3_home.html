@@ -12,12 +12,12 @@ layout: compress
 
 {% include v3_header.html %}
 
-<div class="hero lazyload hero__home hero--logo" data-bg="{{ '/assets/v2/hintergrund.jpg' | relative_url }}">
+<div class="hero lazyload hero__home hero--logo{% if page.schriftzug %} hero--{{ page.schriftzug }}{% endif %}" data-bg="{{ '/assets/v2/hintergrund.jpg' | relative_url }}">
   <div class="hero__wrap">
     <img class="hero__logo" src="{{ '/assets/v3/logo.png' | relative_url }}" width="480" height="651" alt="">
     <h1 class="hero__title">{{ site.title | escape }}</h1>
     <p class="hero__meta"><strong>Landwirtschaftlicher Betrieb<br>&amp; gemeinnütziger Verein</strong></p>
-    <p class="hero__meta">für agrarökologische Bildung,<br>Landschaftspflege und Naturschutz</p>
+    <p class="hero__meta">für agrarökologische Bildung{% unless page.schriftzug %},{% endunless %}<br>Landschaftspflege und Naturschutz</p>
   </div>
 </div>
 
